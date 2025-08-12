@@ -1,0 +1,1096 @@
+.r {
+    color: #6870D1;
+    /* padding-left: 500px;
+    padding-right: 300px; */
+}
+
+/* @media screen and (min-width:992px){
+    .navbar-nav{
+        margin-left: 40rem;
+    } */
+html,
+body {
+    ;
+}
+
+.bas {
+    margin: 0 1.9rem;
+
+}
+
+@media screen and (max-width:992px) {
+    .bas {
+        margin: 0 1rem;
+
+    }
+
+    @media only screen and (min-width:760px) {
+        .h11 {
+            font-size: 60px !important;
+
+        }
+    }
+
+    @media screen and (max-width: 400px) {
+        .h12 {
+            font-size: 60px !important;
+        }
+    }
+}
+
+.ba {
+    margin-left: 2rem;
+}
+
+}
+
+.nav {
+
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 20px;
+    background-color: #f0f4ff;
+}
+
+.navfontsize {
+    font-size: 18px !important;
+    font-family: 'Readex Pro' sans-serif;
+}
+
+.f {
+    color: #8E94E0;
+}
+
+.f1 {
+    font-family: "Readex Pro", sans-serif;
+    font-size: 20px;
+}
+
+.bg1 {
+    background-color: #6870D1;
+    color: white;
+}
+
+.p1 {
+    background-color: #f0f4ff;
+}
+
+.f2 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 40px;
+}
+
+.s {
+    font-size: 50px;
+}
+
+.p {
+    padding-top: 60px;
+    padding-bottom: 20px;
+}
+
+
+.img-grid {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0px;
+}
+
+.c3 {
+    font-family: 'Readex Pro', sans-serif;
+    color: grey;
+    font-size: 18px;
+}
+
+.img-grid img {
+    width: 100%;
+    height: auto;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card-container {
+    position: relative;
+    margin-bottom: 60px;
+
+}
+
+.card-number {
+    position: absolute;
+    bottom: -20px;
+    font-weight: bold;
+    right: 40px;
+    color: #6870D1;
+    font-size: 3rem;
+    z-index: 1;
+    transform: translateY(-5px);
+}
+
+
+.number {
+    background-color: #6870D1;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pt {
+    padding-top: 60px;
+}
+
+.pb {
+    padding-bottom: 50px;
+
+}
+
+.walk {
+    font-family: "Readex Pro", sans-serif;
+    font-size: 35px;
+    color: #454eb3;
+    margin: 0px 0px 16px;
+}
+
+.f3 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 16.8596px;
+    color: #111111;
+}
+
+.pricing {
+    background-color: #6870D1;
+
+}
+
+.pricing-box {
+    color: black;
+    font-size: 16px;
+    font-family: 'Readex Pro', sans-serif;
+    background-color: white;
+    padding: 0px 20px;
+
+}
+
+.pricinghover:hover {
+    color: #6870D1;
+}
+
+.pricing-round {
+    border-radius: 20px !important;
+}
+
+.pri {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 18px;
+}
+
+.acc {
+    font-family: "Readex Pro", sans-serif;
+    font-size: 30px;
+    margin: 0px 70px;
+    padding: 0px 64px;
+}
+
+.acc1 {
+    color: #6870D1;
+}
+
+.accordion-fontsize {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 30px;
+}
+
+
+
+
+.contact-button {
+    color: white;
+    background-color: rgb(245, 97, 220);
+    border-radius: 20px;
+}
+
+.contact-button:hover {
+    background-color: rgb(240, 169, 228);
+}
+
+.contact-image {
+    width: 400px !important;
+    border-radius: 10px;
+}
+
+@media screen and (max-width:500px) {
+    .contact-image {
+    width: 310px !important;
+    border-radius: 10px;
+}
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+.custom-contacts {
+    color: #232323;
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 16px;
+    background-color: #ffffff;
+    margin: 0px 0px 42px;
+    padding: 16px 32px;
+}
+
+
+.contacts-styling1 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 22px;
+    color: #e082c5;
+}
+
+.contacts-styling2 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 17px;
+    color: #6870D1;
+}
+
+
+@media screen and (max-width:992px) {
+    .contacts-styling22 {
+        font-family: 'Readex Pro', sans-serif;
+        font-size: 8px;
+        color: #e082c5;
+
+    }
+
+    .contacts-styling1 {
+        font-family: 'Readex Pro', sans-serif;
+        font-size: 18px;
+        color: #e082c5;
+    }
+}
+
+.contacts-bg {
+    width: 400px;
+    height: 200px;
+    background-color: white;
+    margin: 80px;
+    border-radius: 20px;
+}
+
+.contacts-bg1 {
+    width: 400px;
+    height: 200px;
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 22px;
+    background-color: white;
+    color: #e082c5;
+    border-radius: 20px;
+    margin-left: 70px;
+}
+
+.c:hover {
+    color: white;
+}
+
+.contacts-styling22 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 18px;
+    color: #e082c5;
+}
+
+
+.map-font {
+    color: #454eb3;
+}
+
+.map-bg {
+    background-color: #f0f4ff;
+}
+
+.map-mb {
+    margin-bottom: 100px;
+}
+
+.map-pb {
+    padding-bottom: 400px;
+}
+
+.bt {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 22px;
+    color: white;
+    background-color: #e082c5;
+}
+
+
+.c-btn {
+
+    border-radius: 20px;
+    background-color: blue;
+    justify-content: center;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+
+.cleaning-services {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 100px;
+    color: #454eb3;
+    background-color: #f0f4ff;
+}
+
+@media screen and (max-width:992px) {
+    .cleaning-services {
+        font-family: 'Readex Pro', sans-serif;
+        font-size: 70px;
+        color: #454eb3;
+        background-color: #f0f4ff;
+    }
+}
+
+.cleaning-button1 {
+    width: 200px;
+    height: 50px;
+    background: #7e86da;
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 20px;
+    color: white;
+    border-radius: 30px;
+}
+
+
+.cleaning-button1hov:hover {
+    background-color: #454eb3;
+}
+
+.cleaning-button2 {
+    width: 200px;
+    height: 50px;
+    background: #e785c8;
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 20px;
+    color: white;
+    border-radius: 30px;
+}
+
+.cleaning-button2hov:hover {
+    background-color: #f05bbe;
+}
+
+.cleancol2 {
+    background-color: #454eb3;
+}
+
+.f4 {
+    color: #6870D1;
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 18px;
+}
+
+.inside-cont {
+
+    background-color: #6870D1;
+}
+
+@media screen and (min-width:1000px) {
+    .sha {
+        background-color: #6870D1;
+    }
+}
+
+@media screen and (min-width:1200px) {
+    .s1 {
+        background-color: #f0f4ff;
+    }
+}
+
+.cont {
+    background-color: #6870D1;
+    border-radius: 20px;
+}
+
+@media screen and (min-width:1000px) {
+    .cont {
+        margin-left: -200px !important;
+        background-color: #8e94e0;
+        border-radius: 20px;
+        width: 400px;
+        height: 520px;
+    }
+
+    .inside-cont {
+
+        background-color: #8e94e0;
+    }
+
+}
+
+@media screen and (min-width:576px) {
+    .nar {
+        margin-left: 100px !important;
+        background-color: #8E94E0;
+        width: 400px;
+        height: 500px;
+    }
+}
+
+@media screen and (min-width:1200px) {
+    .row1 {
+        margin-left: -80px !important;
+    }
+
+    .row2 {
+        margin-right: -70px !important;
+    }
+
+    .inside-cont {
+        margin-left: -60px;
+        margin-right: -500px !important;
+
+
+    }
+
+
+}
+
+@media screen and (min-width:650px) {
+    .photo{
+        width: 60px;
+    }
+
+
+}
+
+@media screen and (min-width:300px) and (max-width:600px) {
+    .photo{
+        width: 50px;
+    }
+
+
+}
+.carousel-container {
+    display: flex;
+    justify-content: center;
+    padding: 5vw;
+
+}
+
+/* .carousel{
+    max-width:800px;
+    width:90%;
+
+}
+
+carousel-item{
+    text-align: center;
+    padding: 4vw;
+    background-color: #e082c5;
+    border-radius: 15px;
+}
+
+.custom-carousel-btn{
+    height: 5vw;
+    width: 5vw;
+    background-color: #e082c5;
+    color: #f0f4ff;
+    border:none;
+    border-radius: 50%;
+    font-size:2vw;
+    position: absolute;
+    top:50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    box-shadow: 0px 4px 8px black;
+    transition: background-color 0.3s ease;
+
+}
+.custom-carousel-btn-left{
+
+    left: -7vw;
+}
+
+.custom-carousel-btn-right{
+    right: -7vw;
+}
+
+.custom-carousel-btn:hover{
+    background-color: #7a84e0;
+
+}
+@media (max-width:768px) {
+    .caurosel-container{
+        padding: 3vw;
+    }
+}
+
+.carousel-item{
+    padding: 2vw;
+}
+
+.custom-carousel-btn{
+    width: 4vw;
+    height: 4vw;
+    font-size: 1.8vw;
+}
+
+.custom-carousel-btn.left{
+    left: -5vw;
+
+}
+
+.custom-carousel-btn.right{
+    right: -5v;
+}
+
+@media (max-width:480px){
+    .carousel-container{
+        padding: 2vw;
+    }
+    .carousel-item{
+        padding: 1.5vw;
+    }
+    .custom-curosel-btn{
+        width: 3.5vw;
+        height: 3.5vw;
+    }
+    .custom-carousel-btn.left{
+        left: -4vw;
+    }
+    .custom-carousel-btn.right{
+        right: -4vw;
+    }
+} */
+
+
+
+.carousel-prev {
+
+    height: 60px !important;
+    width: 60px;
+    border-radius: 50% !important;
+    color: white;
+    background-color: #6870D1;
+
+}
+
+
+
+.basha1 {
+    border-top-right-radius: 20px !important;
+    border-top-left-radius: 20px;
+
+}
+
+.basha2 {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.feature-hieght {
+    height: 250px !important;
+}
+
+
+
+@media screen and (max-width: 992px) {
+    .item1 {
+        font-family: "readex Pro", sans-serif;
+        font-size: 10px;
+        padding: auto;
+        margin: 0 40px;
+    }
+}
+
+.item1 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 16px;
+    margin: 0px 70px;
+
+
+}
+
+@media screen and (min-width: 300px) and (max-width: 600px) {
+    .item1 {
+        font-family: 'Readex Pro', sans-serif;
+        font-size: 16px;
+        margin: 0px 20px;
+
+
+    }
+}
+
+.color {
+    color: #6870D1;
+}
+
+.f5 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 20px;
+    color: #111111;
+}
+
+.canvas-icon {
+    background-color: #6870D1;
+    color: #ffffff;
+    width: 55px;
+    height: 55px;
+    font-size: 30px;
+    border-radius: 50%;
+
+}
+
+.pt1 {
+    padding-top: 120px;
+    height: 1000px;
+}
+
+.pt2 {
+    height: 600px;
+}
+
+.features {
+    font-family: "Readex Pro", sans-serif;
+    font-size: 60px;
+    color: #6870D1;
+}
+
+@media screen and (max-width:992px) {
+    .features {
+        font-family: "Readex Pro", sans-serif;
+        font-size: 30px;
+        color: #6870D1;
+    }
+}
+
+.navbar-brand img {
+    height: 30px;
+}
+
+.nav-item-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+@media (min-width: 992px) {
+    .navbar-nav {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+    }
+}
+
+.nav {
+    font-style: "Dancing Script", sans-serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18px;
+    background-color: #f0f4ff;
+}
+
+/* .accordion-button::after {
+    display: none;
+} 
+
+ .accordion-icon {
+    margin-left: auto;
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+    border-radius: 50%;
+    color: #1a1a1b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    margin-right: 60px;
+    padding-bottom: px;
+    transition: all 0.3s ease;
+}
+
+
+.accordion-button.collapsed:hover .accordion-icon {
+    background-color:;
+    color:
+}
+
+
+.accordion-button.collapsed .accordion-icon::before {
+    content: '+';
+    
+}
+
+
+.accordion-button:not(.collapsed) .accordion-icon {
+    background-color: #7a84e0;
+    color:#f6f6fa;
+}
+
+.accordion-button:not(.collapsed) .accordion-icon::before {
+    content: 'x';
+}
+
+
+
+.accordion-button::after{
+    display: none;
+}  */
+
+/* .accordion-iocn{
+    background-color: #454eb3;
+    width:40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: 20px;
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-size: 10px;
+    transition:background-color 0.3s;
+}
+.accordion-icon:hover{
+    background-color: #3060e4;
+}
+fa-plus:hover::before{
+    content: x;
+} */
+.fh {
+    height: 400px;
+}
+
+.big-cont {
+    position: relative;
+}
+
+.small-cont {
+    position: absolute;
+}
+
+.bz {
+    background-color: #8e94e0;
+}
+
+.bu {
+    margin-left: -50px;
+}
+
+
+@media screen and (max-width: 400px) {
+    .bz {
+        background-color: #8e94e0;
+        margin-left: -13rem;
+        width: 415px;
+        min-height: 38rem;
+        border-top-right-radius: 25px;
+        border-top-left-radius: 25px;
+        padding-top: 20px;
+    }
+}
+
+.ln-h{
+    line-height: 1.8;
+    font-size: 20px;
+    color: #3a3e5e;
+}
+@media screen and(min-width:480px) {
+    .accordion-icon {
+        margin-left: 80px !important;
+        width: 50px;
+        height: 50px;
+        font-size: smaller;
+        border-radius: 50%;
+        background-color: #3060e4;
+        color: #000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 50px;
+        margin-right: 30px;
+
+        transition: all 0.3s ease;
+    }
+
+}
+
+/* .pricing-height {
+    height: 1200px;
+} */
+
+.f8 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 23px;
+}
+
+.review-font {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 16px;
+    color: rgb(133, 127, 127);
+}
+
+.price-font {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 30px;
+}
+
+
+.offcanvas-width {
+    width: 500px !important;
+}
+
+.partner-button {
+    width: 200px;
+
+}
+
+.partner-button:hover {
+    background-color: #f05bbe;
+}
+
+.btn-height {
+    padding-top: 80px;
+}
+
+.toggle-button {
+    width: 50px;
+    height: 50px;
+    background-color: #3060e4;
+    border-radius: 50%;
+    font-size: 30px;
+    color: white;
+    border: 0 !important;
+    outline: none;
+    padding-top: 10px;
+}
+
+.b3 {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 10px;
+    color: white;
+}
+
+.b3:hover {
+    color: white;
+}
+
+.stage-font {
+    font-family: "Readex Pro", sans-serif;
+    font-size: 18px;
+    color: #3a3e5e;
+}
+
+.box1 {
+    width: 100px;
+    height: 20px !important;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 80px;
+    margin-top: 50px;
+    padding-bottom: 40px;
+    background-color: #d9e0eb;
+}
+
+.myaccordion {
+    max-width: 90%;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top;
+}
+
+.accordion-button::after {
+    background-image: none;
+    font-family: 'bootstrap-icons !important';
+    content: '+';
+    font-size: 36px;
+    line-height: 22px;
+    color: rgb(85, 84, 84);
+
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.accordion-button:not(.collapsed)::after {
+    background-image: none;
+    content: '+';
+    transform: rotate(45deg);
+    background-color: #2a65cb;
+    color: white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.accordion-button:foucus {
+    box-shadow: none;
+}
+
+.form-height {
+    height: 50px !important;
+}
+
+.form-width{
+    width: 470px !important;
+}
+.form-textarea-height {
+    height: 70px !important;
+    width: 450px !important;
+}
+
+.partner-height {
+    height: 690px !important;
+}
+
+
+
+@media screen and (min-width: 1000px) {
+    .sp1 {
+        border-top-left-radius: 20px !important;
+        border-bottom-left-radius: 20px !important;
+        border-top-right-radius: 0px !important;
+        border-bottom-right-radius: 0px !important;
+    }
+
+}
+
+
+@media screen and (min-width: 300px) and (max-width:900px) {
+    .sp3 {
+        border-bottom-right-radius: 0px !important;
+        border-bottom-left-radius: 0px !important;
+    }
+
+}
+
+@media screen and (min-width: 300px) and (max-width:900px) {
+    .sp5 {
+        border-bottom-right-radius: 0px !important;
+        border-bottom-left-radius: 0px !important;
+    }
+
+}
+
+
+
+@media screen and (min-width: 1000px) and (max-width:1500px) {
+    .sp5 {
+        border-bottom-right-radius: 0px !important;
+        border-bottom-left-radius: 0px !important;
+    }
+
+}
+
+
+@media screen and (min-width: 300px) and (max-width:900px) {
+    .sp4 {
+        border-top-right-radius: 0px !important;
+        border-top-left-radius: 0px !important;
+    }
+
+}
+
+@media screen and (min-width: 1000px) {
+    .sp4 {
+        border-top-left-radius: 0px !important;
+        border-bottom-left-radius: 0px !important;
+    }
+
+}
+
+.acc-header {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 1.87rem !important;
+    color: #6870D1;
+}
+
+.item-font {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 18px;
+    color: #3a3e53;
+}
+
+
+
+/* .container {
+  max-width: 1200px;
+  padding: 20px;
+}
+
+
+@media screen and (max-width: 600px) {
+  .form-control {
+    width: 100% !important;
+  }
+  .contact-button {
+    width: 100% !important;
+  }
+  .form-textarea-height {
+    height: 90px !important;
+  }
+  .ps-lg-5 {
+    padding-left: 15px !important;
+  }
+  .contact-image {
+    width: 100%;
+    height: auto;
+  }
+}
+
+
+@media screen and (max-width: 900px) {
+  .form-width {
+    width: 350px !important;
+  }
+  .form-height {
+    height: 40px !important;
+  }
+  .contact-button {
+    font-size: 16px;
+    padding: 10px;
+    width: 80%;
+  }
+  .contact-image {
+    width: 80%;
+    height: auto;
+  }
+}  */
+
+
+.contact-font{
+    font-family: 'Readex Pro',sans-serif;
+    font-size:55px;
+
+    color: #6870D1;
+}
+.ra{
+    font-family: 'Readex Pro',sans-serif;
+    font-size: 18px;
+}
+
+.mt{
+    padding-bottom: 60px;
+}
+
+.bh{
+    font-family: 'Readex Pro',sans-serif;
+    font-size: 18px;
+    background-color: #6870D1;
+}
+
+.bh:hover{
+    background-color:rgb(79, 79, 192);
+}
+
+.box-height{
+    padding-top: 90px !important;
+}
